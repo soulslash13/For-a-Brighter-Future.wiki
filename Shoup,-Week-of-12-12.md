@@ -1,0 +1,1 @@
+Created two background songs over the previous weeks, began work on a new song this week, and worked on the player spritesheet.

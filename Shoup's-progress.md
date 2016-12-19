@@ -1,3 +1,4 @@
+#Week of 12 12
 1) Created Player Spritesheet
 
 2) Created First Area BGM
@@ -9,3 +10,8 @@
 5) Created Second Area BGM
 
 6) Began drawing a reference map for the game
+
+#Week of 12 19
+1)Created corrugated metal wall texture
+
+2)

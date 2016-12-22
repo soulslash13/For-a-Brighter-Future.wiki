@@ -14,4 +14,4 @@
 #Week of 12 19
 1)Created corrugated metal wall texture
 
-2)
+2)Created brick wall texture

@@ -17,3 +17,5 @@
 2)Created brick wall texture
 
 3)Helped Jon get movement to work
+
+#Week of 1 3

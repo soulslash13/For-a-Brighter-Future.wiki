@@ -9,3 +9,6 @@ Week of 12/19
      2.Started coding multiple scripts for project.
 
      3.Created player movement.
+Week of 1/1
+
+     1. Was a cool dewd.

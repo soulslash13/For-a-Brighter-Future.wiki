@@ -1,13 +1,13 @@
 #Week of 12-12
 1) Created Player Spritesheet
 
-2) Created First Area BGM
+2) Created Oil Graveyard BGM
 
-3) Created First Dungeon BGM
+3) Created Steam Dungeon BGM
 
 4) Created First Town BGM
 
-5) Created Second Area BGM
+5) Created Forest Area BGM
 
 6) Began drawing a reference map for the game
 
@@ -20,3 +20,5 @@
 
 #Week of 1-3
 1)Created sprites for health system
+
+2)Created Lake Area BGM

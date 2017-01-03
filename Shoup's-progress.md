@@ -15,3 +15,5 @@
 1)Created corrugated metal wall texture
 
 2)Created brick wall texture
+
+3)Helped Jon get movement to work

@@ -5,11 +5,12 @@
 
 3. Completed idle steam animation for 1st boss
 
-4. Currently working on attack animation for 1st boss
-
-5. Currently working on moving animation for 1st boss
+4. Attack animation for steamboss WIP
 
 #Week of 12/19
-1. Currently working on move R/L animations for 1st boss
+1. Movement for steamboss WIP
 
-2. 
+2. Completed steamboss design
+
+#Week of 1/2
+1. Steamboss cave

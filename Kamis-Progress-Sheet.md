@@ -11,4 +11,14 @@ Week of 12/19
      3.Created player movement.
 Week of 1/1
 
-     1. Was a cool dewd.
+     1. Built level 1 map. 
+
+     2. Built map pieces.
+ 
+     3. Worked on Code and Hitboxes.
+
+Week of 1/9
+
+     1. Worked on more hitboxes.
+    
+     2. Worked on more map pieces and buildings

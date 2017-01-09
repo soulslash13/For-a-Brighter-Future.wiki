@@ -26,3 +26,5 @@
 3)Created Solar City BGM
 
 4)Created copper steam pipe tiles
+
+5)Created sand walk, grass walk, hit, boss hit, and swing sound effects

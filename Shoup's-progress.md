@@ -40,4 +40,4 @@
 
 5)Created area transition SFX
 
-6)Helped Jon get attack animation to work
+6)Helped Jon try to get attack animation to work

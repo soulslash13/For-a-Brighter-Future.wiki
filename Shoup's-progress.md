@@ -37,3 +37,7 @@
 3)Created Voice SFX
 
 4)Created Water Facility BGM
+
+5)Created area transition SFX
+
+6)Helped Jon get attack animation to work

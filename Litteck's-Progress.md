@@ -14,3 +14,17 @@
 
 #Week of 1/2
 1. Steamboss cave
+
+#Week of 1/9
+1. Made multiple extra character sprites for other characters in the game
+
+2. Made another "main" character full spritesheet, could be the boss at the factory
+
+3. Made trees for the tree/polluted section of the map
+
+4. Began work on the inside of the factory
+
+#Week of 1/17
+1. Made more characters
+
+2. Resumed work on the inside of factory

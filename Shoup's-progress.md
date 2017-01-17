@@ -41,3 +41,6 @@
 5)Created area transition SFX
 
 6)Helped Jon try to get attack animation to work
+
+#Week of 1-17
+1)

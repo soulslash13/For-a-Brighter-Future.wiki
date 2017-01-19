@@ -18,6 +18,5 @@ Week of 1/9
 -Made Side Wall Texture  
   
 Week of 1/16  
--Made Side Wall Texture  
 -Finished Map Texture  
 -Added vignette for map  

@@ -22,3 +22,12 @@ Week of 1/9
      1. Worked on more hitboxes.
     
      2. Worked on more map pieces and buildings
+
+Week of 1/17
+
+     1. Worked on coding hits
+
+     2. Added Sound
+
+     3. Worked on player arm animations
+

@@ -6,8 +6,8 @@ Week of 12/19
 -Made cobble path textures, both vertical and horizontal  
   
 Week of 12/26  
--Enjoyed holiday season
--Unfortunately procrastinated on 2D Roguelike tutorial
+-Enjoyed holiday season  
+-Unfortunately procrastinated on 2D Roguelike tutorial  
   
 Week of 1/2  
 -Finished Cobble Path Corner textures, cobble path finished
@@ -15,7 +15,9 @@ Week of 1/2
 Week of 1/9  
 -Actually finished 2D Roguelike tutorial  
 -Created stone wall texture  
+-Made Side Wall Texture  
   
 Week of 1/16  
 -Made Side Wall Texture  
 -Finished Map Texture  
+-Added vignette for map  

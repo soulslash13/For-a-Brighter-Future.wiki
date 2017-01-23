@@ -44,3 +44,7 @@
 
 #Week of 1-17
 1)Began work on forest floor tiles
+
+#Week of 1-23
+1)Fixed a looping mistake with walking sounds
+2)

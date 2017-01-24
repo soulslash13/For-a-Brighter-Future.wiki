@@ -48,4 +48,6 @@
 #Week of 1-23
 1)Fixed a looping mistake with walking sounds
 
-2)
+2)Finished Forest Floor
+
+3)Began making tall grass

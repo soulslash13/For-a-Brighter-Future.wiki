@@ -31,3 +31,13 @@ Week of 1/17
 
      3. Worked on player arm animations
 
+Week of 1/23
+
+     1. Added and fixed Sound
+
+     2. Started Transitions
+
+     3. Added working healthbar
+
+     4. Made minor fixes to player sprites
+

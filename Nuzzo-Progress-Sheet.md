@@ -15,6 +15,7 @@ Week of 1/2
 Week of 1/9  
 -Actually finished 2D Roguelike tutorial  
 -Created stone wall texture  
+-Fixed map texture   
 -Made Side Wall Texture  
   
 Week of 1/16  

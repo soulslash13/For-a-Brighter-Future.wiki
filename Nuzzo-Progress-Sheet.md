@@ -20,4 +20,6 @@ Week of 1/9
   
 Week of 1/16  
 -Finished Map Texture  
--Added vignette for map  
+  
+Week of 1/23  
+-Edited/Fixed Map Texture  

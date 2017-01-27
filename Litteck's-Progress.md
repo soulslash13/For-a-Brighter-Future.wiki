@@ -28,3 +28,11 @@
 1. Made more characters
 
 2. Resumed work on the inside of factory
+
+#Week of 1/23
+1. Began work on leadup cave to Steamboss
+
+2. Made 2 enemy sprites
+
+3. Made push blocks for the steamboss puzzle
+

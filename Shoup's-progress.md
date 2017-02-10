@@ -71,3 +71,5 @@
 5)Redid polluted grass & water
 
 6)Created boulder to block the river
+
+7)Began creating the water treatment dam

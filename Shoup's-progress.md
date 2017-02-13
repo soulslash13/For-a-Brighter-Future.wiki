@@ -73,3 +73,6 @@
 6)Created boulder to block the river
 
 7)Began creating the water treatment dam
+
+#Week of 2-13
+1)Continued work on water treatment dam

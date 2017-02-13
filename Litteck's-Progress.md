@@ -36,3 +36,16 @@
 
 3. Made push blocks for the steamboss puzzle
 
+#Week of 1/30
+1. Finished leadup to steamboss cave
+
+2. Cleaned up photoshop file for easier use
+
+#Week of 2/6
+1. Finished pump jack sprites
+
+2. Finished steam holes in floor in the steamboss leadup cave
+
+#Week of 2/13
+
+1. Finished rocks for the steamboss leadup cave

@@ -41,3 +41,24 @@ Week of 1/23
 
      4. Made minor fixes to player sprites
 
+Week of 1/30
+
+     1. Added and began work on an enemy
+
+     2. Worked on the enemy
+
+Week of 2/6
+
+     1. Continued working on enemy
+
+     2. Added inside of factory area
+
+     3. Created working background transitions between areas
+
+     4. Added and fixed enemy health system
+
+     5. Began work on fixing enemy and player damages
+
+     6. Fixed enemy and player hit areas(player still broken)
+
+Week of 2/13 

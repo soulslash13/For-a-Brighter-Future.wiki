@@ -75,4 +75,4 @@
 7)Began creating the water treatment dam
 
 #Week of 2-13
-1)Continued work on water treatment dam
+1)Finished water treatment dam outside

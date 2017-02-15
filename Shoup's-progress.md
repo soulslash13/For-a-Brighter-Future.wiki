@@ -79,4 +79,8 @@
 
 2)Made a non-polluted water treatment dam outside
 
-3)
+3)Created Water Wheel
+
+4)Created Solar Panel
+
+5)Created Windmill

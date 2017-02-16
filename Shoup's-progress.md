@@ -84,3 +84,5 @@
 4)Created Solar Panel
 
 5)Created Windmill
+
+6)Wrote a script to make the windmill and water wheel spin

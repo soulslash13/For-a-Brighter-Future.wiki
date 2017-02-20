@@ -72,4 +72,5 @@ Week of 2/13
 Week of 2/20
 
 Week of 2/27
-     Enjoyed Vacation
+
+     1. Enjoyed Vacation

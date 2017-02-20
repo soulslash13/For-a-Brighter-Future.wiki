@@ -62,3 +62,14 @@ Week of 2/6
      6. Fixed enemy and player hit areas(player still broken)
 
 Week of 2/13 
+
+     1. Worked on enemy and player code
+
+     2. Fixed Multiple Bugs
+
+     3. Fixed and completely re-did the player animator
+
+Week of 2/20
+
+Week of 2/27
+     Enjoyed Vacation

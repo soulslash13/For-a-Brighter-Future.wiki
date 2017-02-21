@@ -86,3 +86,8 @@
 5)Created Windmill
 
 6)Wrote a script to make the windmill and water wheel spin
+
+#Week of 2-20
+1)Created windmill tower
+
+2)Created windmill prefab including tower and blades

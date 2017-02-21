@@ -71,6 +71,14 @@ Week of 2/13
 
 Week of 2/20
 
+     1. Fixed enemy and player interactions
+
+     2. Added Sound and animation for player being hit by an enemy
+
+     3. Added working Game Over function and screen
+
+     4. Worked on procedural enemy Spawning
+
 Week of 2/27
 
      1. Enjoyed Vacation

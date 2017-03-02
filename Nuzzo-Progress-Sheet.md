@@ -23,3 +23,7 @@ Week of 1/16
   
 Week of 1/23  
 -Edited/Fixed Map Texture  
+  
+Week of 2/27  
+-Added fence texture  
+-Added tank spritesheet  

@@ -47,5 +47,15 @@
 2. Finished steam holes in floor in the steamboss leadup cave
 
 #Week of 2/13
-
 1. Finished rocks for the steamboss leadup cave
+
+#Week of 2/20
+1. Sprite work
+
+#week of 2/27
+1. Redid the entire Steamboss
+
+2. Uploaded a few sprites
+
+#Week of 3/6
+1. Began work on spider enemy

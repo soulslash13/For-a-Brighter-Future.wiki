@@ -109,6 +109,9 @@
 
 3)Animated Tentacles and Kraken
 
-4)Created random wobble scripts
+4)Created random wobble script
 
 5)Laid out water treatment dam boss room
+
+#Week of 3-6
+1)Finished the boss room in the dam

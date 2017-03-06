@@ -106,3 +106,9 @@
 1)Created Sludge Kraken
 
 2)Created Sludge Tentacles
+
+3)Animated Tentacles and Kraken
+
+4)Created random wobble scripts
+
+5)Laid out water treatment dam boss room

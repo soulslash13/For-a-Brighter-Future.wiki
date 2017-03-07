@@ -27,3 +27,4 @@ Week of 1/23
 Week of 2/27  
 -Added fence texture  
 -Added tank spritesheet  
+-Made projectile for tank  

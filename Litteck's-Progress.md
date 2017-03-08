@@ -59,3 +59,7 @@
 
 #Week of 3/6
 1. Began work on spider enemy
+
+2. Finished spider goop attack anim
+
+3. Finished spider move anim

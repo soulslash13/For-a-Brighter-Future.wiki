@@ -119,3 +119,5 @@
 2)Began working on furniture
 
 3)Created steam jet for first boss room
+
+4)Created vertical steam jet for puzzle room

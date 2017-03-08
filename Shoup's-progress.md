@@ -115,3 +115,5 @@
 
 #Week of 3-6
 1)Finished the boss room in the dam
+
+2)Began working on furniture

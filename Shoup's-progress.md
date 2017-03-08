@@ -117,3 +117,5 @@
 1)Finished the boss room in the dam
 
 2)Began working on furniture
+
+3)Created steam jet for first boss room

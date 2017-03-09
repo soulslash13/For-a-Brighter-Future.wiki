@@ -28,3 +28,7 @@ Week of 2/27
 -Added fence texture  
 -Added tank spritesheet  
 -Made projectile for tank  
+  
+Week of 3/6  
+-Fixed tank spritesheet, added more frames  
+-Added smoke particle effect  

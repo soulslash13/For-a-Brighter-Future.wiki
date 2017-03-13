@@ -63,3 +63,8 @@
 2. Finished spider goop attack anim
 
 3. Finished spider move anim
+
+4. Set the groundwork for a polluted enemy
+
+#Week of 3/13
+1. Began work on polluted spider enemy

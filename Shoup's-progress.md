@@ -121,3 +121,5 @@
 3)Created steam jet for first boss room
 
 4)Created vertical steam jet for puzzle room
+
+5)Worked on assembling hitboxes and physics for the steam boss puzzle room

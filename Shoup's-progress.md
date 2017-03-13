@@ -123,3 +123,6 @@
 4)Created vertical steam jet for puzzle room
 
 5)Worked on assembling hitboxes and physics for the steam boss puzzle room
+
+#Week of 3-13
+1)Made steam jets disable when covered

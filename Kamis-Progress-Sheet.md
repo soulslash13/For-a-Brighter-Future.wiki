@@ -82,3 +82,17 @@ Week of 2/20
 Week of 2/27
 
      1. Enjoyed Vacation
+
+Week of 3/6
+
+     1. Created animator for Tank
+
+     2. Fixed errors with Tank's animators
+
+     3. Created a shooting enemy script(broken)
+
+     4. Worked on fixing shooting enemy script(still broken)
+
+Week of 3/13
+
+     1. Gave up on shooting enemy script and started a script specifically for tanks

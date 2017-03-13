@@ -68,3 +68,5 @@
 
 #Week of 3/13
 1. Began work on polluted spider enemy
+
+2. Completed "Sprite Fairies" enemy

@@ -70,3 +70,5 @@
 1. Began work on polluted spider enemy
 
 2. Completed "Sprite Fairies" enemy
+
+3. Uploaded all of my photoshop doc to GitHub

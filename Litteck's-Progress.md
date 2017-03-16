@@ -72,3 +72,5 @@
 2. Completed "Sprite Fairies" enemy
 
 3. Uploaded all of my photoshop doc to GitHub
+
+4. Created Super Hi-res mockup of realistic pipe room

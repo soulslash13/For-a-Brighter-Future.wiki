@@ -1,4 +1,5 @@
 #Week of 12-12
+
 1) Created Player Spritesheet
 
 2) Created Oil Graveyard BGM
@@ -12,6 +13,7 @@
 6) Began drawing a reference map for the game
 
 #Week of 12-19
+
 1)Created corrugated metal wall texture
 
 2)Created brick wall texture
@@ -19,6 +21,7 @@
 3)Helped Jon get movement to work
 
 #Week of 1-3
+
 1)Created sprites for health system
 
 2)Created Lake Area BGM
@@ -30,6 +33,7 @@
 5)Created sand walk, grass walk, hit, boss hit, and swing sound effects
 
 #Week of 1-9
+
 1)Created concrete roof
 
 2)Created Corrugated Metal Roof
@@ -43,9 +47,11 @@
 6)Helped Jon try to get attack animation to work
 
 #Week of 1-17
+
 1)Began work on forest floor tiles
 
 #Week of 1-23
+
 1)Fixed a looping mistake with walking sounds
 
 2)Finished Forest Floor
@@ -55,11 +61,13 @@
 4)Began work on river tiles
 
 #Week of 1-30
+
 1)Finished river tiles
 
 2)Created thruster sounds for flying robot enemy
 
 #Week of 2-6
+
 1)Revised Forest Tiles
 
 2)Began work on village houses
@@ -75,6 +83,7 @@
 7)Began creating the water treatment dam
 
 #Week of 2-13
+
 1)Finished water treatment dam outside
 
 2)Made a non-polluted water treatment dam outside
@@ -88,6 +97,7 @@
 6)Wrote a script to make the windmill and water wheel spin
 
 #Week of 2-20
+
 1)Created windmill tower
 
 2)Created windmill prefab including tower and blades
@@ -103,6 +113,7 @@
 7)Created fourth floor of water treatment dam
 
 #Week of 2-27
+
 1)Created Sludge Kraken
 
 2)Created Sludge Tentacles
@@ -114,6 +125,7 @@
 5)Laid out water treatment dam boss room
 
 #Week of 3-6
+
 1)Finished the boss room in the dam
 
 2)Began working on furniture
@@ -125,6 +137,7 @@
 5)Worked on assembling hitboxes and physics for the steam boss puzzle room
 
 #Week of 3-13
+
 1)Made steam jets disable when covered
 
 2)Made steam gauge fill as the correct jets are covered

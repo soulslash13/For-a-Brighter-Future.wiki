@@ -126,3 +126,7 @@
 
 #Week of 3-13
 1)Made steam jets disable when covered
+
+2)Made steam gauge fill as the correct jets are covered
+
+3)Made the pipes covering the exit explode once the gauge fills

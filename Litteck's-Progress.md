@@ -80,4 +80,8 @@
 
 2. Finished "Energy Trees"
 
-3. Finished roadside grass tiels
+3. Finished roadside grass tiles
+
+4. Finished food cart
+
+5. Finished Foo Man Chu sprite

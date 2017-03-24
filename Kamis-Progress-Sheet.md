@@ -96,3 +96,17 @@ Week of 3/6
 Week of 3/13
 
      1. Gave up on shooting enemy script and started a script specifically for tanks
+     
+     2. Worked on the tank
+
+Week of 3/20
+
+     1. Finished broken tank script
+
+     2. Animated tank and fixed animations
+
+     3. Worked on fixing tank script
+
+     4. Adjusted multiple scripts to allow arrays of enemies to be spawned and managed by AI.
+
+     5. Continued working on the tank

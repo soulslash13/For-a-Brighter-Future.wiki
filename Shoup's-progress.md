@@ -145,3 +145,5 @@
 3)Made the pipes covering the exit explode once the gauge fills
 
 # Week of 3-27
+
+1) Continued work on bringing the steam boss to life

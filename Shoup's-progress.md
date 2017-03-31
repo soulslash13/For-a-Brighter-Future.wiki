@@ -151,3 +151,5 @@
 # Week of 3-27
 
 1) Continued work on bringing the steam boss to life
+
+2) Finally brought the steam boss to life

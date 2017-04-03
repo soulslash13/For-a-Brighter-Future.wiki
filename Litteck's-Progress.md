@@ -85,3 +85,9 @@
 4. Finished food cart
 
 5. Finished Foo Man Chu sprite
+
+# Week of 3/27
+1. Redid final area
+
+# Week of 4/3
+1. 

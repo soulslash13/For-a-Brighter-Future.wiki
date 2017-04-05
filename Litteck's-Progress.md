@@ -90,4 +90,6 @@
 1. Redid final area
 
 # Week of 4/3
-1. 
+1. Created a turret & acted like the tank never existed
+
+2. Argued about who's name will come first in the credits

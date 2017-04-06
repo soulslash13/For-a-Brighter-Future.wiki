@@ -93,3 +93,5 @@
 1. Created a turret & acted like the tank never existed
 
 2. Argued about who's name will come first in the credits
+
+3. Added more buildings to the final area

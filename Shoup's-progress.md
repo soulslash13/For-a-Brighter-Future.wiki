@@ -159,3 +159,5 @@
 1) Made a pretty looking door
 
 2) Worked on a script to make the door open when the player touches it
+
+3) Finished the script to make the pretty door work

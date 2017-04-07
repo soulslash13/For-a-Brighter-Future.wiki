@@ -110,3 +110,29 @@ Week of 3/20
      4. Adjusted multiple scripts to allow arrays of enemies to be spawned and managed by AI.
 
      5. Continued working on the tank
+
+Week of 3/27
+
+     1. Finished Tank Script
+
+     2. Created working spawnpoints / destruction scripts
+
+     3. Worked on turret
+
+     4. Built new map and made it work
+
+Week of 4/3
+
+     1. Made the turret work
+
+     2. Made all scripts interact properly
+
+     3. implemented Xander's scripts
+
+     4. Made tank spawn cans and player use Xander's gears
+
+     5. Made gears damage turrets and cans damage the player
+
+     6. Made gears and cans destroy themselves when touching the target
+
+     7. Worked on forcing the gears and cans to destroy when touching walls(currently doesn't work)

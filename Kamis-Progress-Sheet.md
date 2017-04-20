@@ -136,3 +136,9 @@ Week of 4/3
      6. Made gears and cans destroy themselves when touching the target
 
      7. Worked on forcing the gears and cans to destroy when touching walls(currently doesn't work)
+
+Week of 4/18
+
+     1. Fixed turrets
+
+     2. Made working bullets and gears properly interact with the world

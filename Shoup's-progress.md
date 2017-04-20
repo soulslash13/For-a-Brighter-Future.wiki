@@ -161,3 +161,9 @@
 2) Worked on a script to make the door open when the player touches it
 
 3) Finished the script to make the pretty door work
+
+# Week of 4-17
+
+1) Assembled the forest area
+
+2) Re-packaged all of the prefabs I created previously to make them easier to download

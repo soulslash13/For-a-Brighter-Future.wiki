@@ -95,3 +95,15 @@
 2. Argued about who's name will come first in the credits
 
 3. Added more buildings to the final area
+
+# Week of 4/10
+1. Created more buildings in the end area
+
+# Week of 4/17
+1. Added more roads in the end area
+
+2. Designed a truck
+
+3. Designed a Car
+
+4. Designed a solar panel truck

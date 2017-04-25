@@ -107,3 +107,8 @@
 3. Designed a Car
 
 4. Designed a solar panel truck
+
+# Week of 4/24
+1. Finished the solar panels on the road
+
+2. Finished detailing the rest of the road

@@ -167,3 +167,15 @@
 1) Assembled the forest area
 
 2) Re-packaged all of the prefabs I created previously to make them easier to download
+
+# Week of 4-24
+
+1) Made path for the village
+
+2) Redid path for the village
+
+3) Made a dry and wet version of the village
+
+4) Filled the village with houses
+
+5) Relocated the windmill and water wheel to the village

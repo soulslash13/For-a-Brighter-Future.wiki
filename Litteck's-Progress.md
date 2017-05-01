@@ -112,3 +112,10 @@
 1. Finished the solar panels on the road
 
 2. Finished detailing the rest of the road
+
+# Week of 5/1
+1. Added a lot of buildings into the end area
+
+2. Planned a park in the end area
+
+3. Begin work on the park

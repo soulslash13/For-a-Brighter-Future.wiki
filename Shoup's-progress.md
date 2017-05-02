@@ -181,3 +181,7 @@
 5) Relocated the windmill and water wheel to the village
 
 6) Remade a prefeab... twice
+
+# Week of 5-1
+
+1) Worked on blocked river

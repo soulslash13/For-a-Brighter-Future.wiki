@@ -142,3 +142,19 @@ Week of 4/18
      1. Fixed turrets
 
      2. Made working bullets and gears properly interact with the world
+
+Week of 4/24
+
+     1. Added new rooms made by Xander.
+
+     2. Fixed various errors and bugs with hit-boxes and detection
+
+     3. You can now get a game over and end the game.
+
+Week of 5/1
+
+     1. Fixed more bugs
+
+     2. Fixed rock pulling script
+
+     3. Fixed bugs with transitions

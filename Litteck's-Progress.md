@@ -125,3 +125,7 @@
 5. Finished path for park
 
 6. Added trees to park
+
+7. Added couple to park
+
+8. Park is finished!

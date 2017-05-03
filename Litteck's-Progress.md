@@ -119,3 +119,9 @@
 2. Planned a park in the end area
 
 3. Begin work on the park
+
+4. Finished bridge for park
+
+5. Finished path for park
+
+6. Added trees to park

@@ -187,3 +187,9 @@
 1) Worked on blocked river
 
 2) Redid a prefab, again
+
+3) Gave the player a magnetic force field
+
+# Week of 5-7
+
+1) 

@@ -129,3 +129,12 @@
 7. Added couple to park
 
 8. Park is finished!
+
+# Week of 5/8
+1. Cleaned up road
+
+2. Cleaned up park
+
+3. Organized photoshop doc
+
+4. Began laying out grid for buildings

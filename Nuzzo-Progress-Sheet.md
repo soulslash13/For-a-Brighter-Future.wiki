@@ -37,3 +37,6 @@ Week of 3/27
 -Made thin tunnel texture  
 -Made cacti textures  
 -Made explosion animation sheet  
+  
+Week of 5/8  
+-Created rough sketch and started working on lake tiles  

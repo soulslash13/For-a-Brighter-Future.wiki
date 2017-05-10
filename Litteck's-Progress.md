@@ -138,3 +138,11 @@
 3. Organized photoshop doc
 
 4. Began laying out grid for buildings
+
+5. Continued grid for buildings
+
+6. Made final city bigger
+
+7. Extended roads and added detail dto them
+
+8. 

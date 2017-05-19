@@ -193,3 +193,15 @@
 # Week of 5-7
 
 1) Uploaded a bunch of prefabs to github
+
+# Week of 5-15
+
+1) Stole the "complete" version of the game from Jon
+
+2) Studied Jon's Spaghetti code
+
+3)Fixed some of Jon's long standing issues that were bothering me
+
+4) Got the player's attack to interact with the boulder blocking the river
+
+5) Finished the village and blocked river areas

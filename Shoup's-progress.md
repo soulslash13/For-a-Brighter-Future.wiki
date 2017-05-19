@@ -200,7 +200,7 @@
 
 2) Studied Jon's Spaghetti code
 
-3)Fixed some of Jon's long standing issues that were bothering me
+3) Fixed some of Jon's long standing issues that were bothering me
 
 4) Got the player's attack to interact with the boulder blocking the river
 

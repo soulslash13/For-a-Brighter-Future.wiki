@@ -158,3 +158,21 @@ Week of 5/1
      2. Fixed rock pulling script
 
      3. Fixed bugs with transitions
+
+Week of 5/8
+
+     1. Added graphics for pulling rocks
+
+     2. Fixed multiple bugs
+
+     3. Added new areas and set up the prefabs
+
+     4. stitched all the areas currently done together and allowed backwards traveling.
+
+Week of 5/15
+
+     1. Went to New York, Kennywood, and practice.
+
+Week of 5/22
+
+     1.

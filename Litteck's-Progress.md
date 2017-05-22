@@ -143,6 +143,12 @@
 
 6. Made final city bigger
 
-7. Extended roads and added detail dto them
+7. Extended roads and added detail to them
 
-8. 
+# Week of 5/15
+1. Continued work on final city
+
+2. Finished the entire grid, only thing left is to fill it in with buildings
+
+# Week of 5/22
+1. Finished End city

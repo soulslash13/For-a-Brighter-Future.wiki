@@ -40,3 +40,6 @@ Week of 3/27
   
 Week of 5/8  
 -Created rough sketch and started working on lake tiles  
+  
+Week of 5/22  
+-Touched up lake area, made it totally gross  

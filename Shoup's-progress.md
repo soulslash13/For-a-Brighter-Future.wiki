@@ -205,3 +205,17 @@
 4) Got the player's attack to interact with the boulder blocking the river
 
 5) Finished the village and blocked river areas
+
+# Week of 5-22
+
+1) Added lake path
+
+2) Added lake area
+
+3) Constructed both areas to have proper foregrounds and walls
+
+4) Put enemies all over the map
+
+5) Remade the steamboss AGAIN
+
+6) Brought over the super cute and scary sludge kraken
